@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="life-bg" x1="0" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F2EB"/>
+      <stop offset="100%" stop-color="#E6E0D3"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#life-bg)"/>
+  <!-- Tall travertine gallery window light -->
+  <rect x="85" y="70" width="430" height="630" fill="#FAF9F6" stroke="#DBD5C9" stroke-width="1.2"/>
+  <line x1="300" y1="70" x2="300" y2="700" stroke="#E5E2DC" stroke-width="1"/>
+  <line x1="85" y1="310" x2="515" y2="310" stroke="#E5E2DC" stroke-width="1"/>
+  <!-- Editorial Figure: Structured Camel Coat over Monochrome Tailoring -->
+  <ellipse cx="300" cy="186" rx="21" ry="27" fill="#775542"/>
+  <rect x="292" y="210" width="16" height="22" fill="#775542"/>
+  <path d="M278 184 C278 152, 323 152, 322 184 C314 166, 288 166, 278 184 Z" fill="#141414"/>
+  <!-- Inner charcoal turtleneck & trouser column -->
+  <rect x="278" y="232" width="44" height="190" fill="#1C1C1C"/>
+  <path d="M266 422 L334 422 L344 686 L308 686 L300 495 L292 686 L256 686 Z" fill="#141414"/>
+  <!-- Structured Camel Trench Coat -->
+  <path d="M236 246 L278 232 L278 585 L224 585 L234 316 L208 424 L188 418 L220 264 Z" fill="#C49A6C" stroke="#141414" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M364 246 L322 232 L322 585 L376 585 L366 316 L392 424 L412 418 L380 264 Z" fill="#C49A6C" stroke="#141414" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Coat Lapels & Belt -->
+  <polygon points="278,232 254,284 278,314" fill="#B2875A" stroke="#141414" stroke-width="1.2"/>
+  <polygon points="322,232 346,284 322,314" fill="#B2875A" stroke="#141414" stroke-width="1.2"/>
+  <rect x="230" y="368" width="48" height="12" fill="#9E7348" stroke="#141414" stroke-width="1"/>
+  <rect x="322" y="368" width="48" height="12" fill="#9E7348" stroke="#141414" stroke-width="1"/>
+  <!-- Loafers -->
+  <path d="M256 686 L292 686 L295 702 L248 702 Z" fill="#141414"/>
+  <path d="M308 686 L344 686 L352 702 L305 702 Z" fill="#141414"/>
+  <!-- Gold Accent Line -->
+  <rect x="46" y="48" width="28" height="2" fill="#A88440"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="hm-bg" x1="0" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7E4DC"/>
+      <stop offset="100%" stop-color="#D4CFC4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#hm-bg)"/>
+  <!-- Brutalist travertine architectural block -->
+  <rect x="64" y="96" width="230" height="604" fill="#F4F1EA"/>
+  <rect x="320" y="140" width="216" height="560" fill="#DCD7CB"/>
+  <!-- Editorial Silhouette: Boxy Charcoal Jacket + Wide Pleated Trousers -->
+  <ellipse cx="300" cy="182" rx="22" ry="28" fill="#7D5C48"/>
+  <rect x="291" y="206" width="18" height="24" fill="#7D5C48"/>
+  <path d="M277 178 C278 148, 324 148, 323 178 C316 164, 286 164, 277 178 Z" fill="#141414"/>
+  <!-- Crisp White Heavyweight Tee -->
+  <rect x="276" y="230" width="48" height="165" fill="#FAF9F6" stroke="#141414" stroke-width="1.2"/>
+  <!-- Oversized Boxy Charcoal Jacket -->
+  <path d="M214 248 L276 230 L276 410 L226 410 L228 296 L208 392 L182 384 L204 260 Z" fill="#262626" stroke="#141414" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M386 248 L324 230 L324 410 L374 410 L372 296 L392 392 L418 384 L396 260 Z" fill="#262626" stroke="#141414" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Wide Pleated Trousers -->
+  <path d="M236 410 L364 410 L388 686 L312 686 L300 492 L288 686 L212 686 Z" fill="#161616" stroke="#141414" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Trouser front pleats -->
+  <line x1="264" y1="418" x2="254" y2="540" stroke="#3B3B3B" stroke-width="1.2"/>
+  <line x1="336" y1="418" x2="346" y2="540" stroke="#3B3B3B" stroke-width="1.2"/>
+  <!-- Chunky Derby Shoes -->
+  <path d="M212 686 L284 686 L288 704 L204 704 Z" fill="#0F0F0F"/>
+  <path d="M316 686 L388 686 L396 704 L312 704 Z" fill="#0F0F0F"/>
+  <!-- Subtle Stone Border Line -->
+  <rect x="46" y="48" width="28" height="2" fill="#141414"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="su-bg" x1="0" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1EFE8"/>
+      <stop offset="100%" stop-color="#E2DDD2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#su-bg)"/>
+  <!-- Sunlit diagonal frame -->
+  <polygon points="150,0 600,0 600,560 0,320" fill="#FAF9F6" fill-opacity="0.55"/>
+  <rect x="80" y="658" width="440" height="142" fill="#D7D1C5"/>
+  <!-- Editorial Silhouette: Washed-Sage Cropped Boxy Shirt + Relaxed Denim -->
+  <ellipse cx="300" cy="186" rx="21" ry="27" fill="#71513F"/>
+  <rect x="292" y="210" width="16" height="22" fill="#71513F"/>
+  <path d="M279 182 C279 152, 322 152, 321 182 C312 167, 288 167, 279 182 Z" fill="#1B1A19"/>
+  <!-- Cropped Washed-Sage Boxy Overshirt -->
+  <path d="M234 244 L286 228 L314 228 L366 244 L390 330 L356 338 L346 284 L350 398 L250 398 L254 284 L244 338 L210 330 Z" fill="#7F8E79" stroke="#141414" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Inner white tee peeking at collar & hem -->
+  <polygon points="286,228 314,228 300,248" fill="#FAF9F6" stroke="#141414" stroke-width="1.2"/>
+  <rect x="252" y="398" width="96" height="18" fill="#FAF9F6" stroke="#141414" stroke-width="1.2"/>
+  <!-- Chest pocket -->
+  <rect x="316" y="282" width="24" height="28" fill="#72816C" stroke="#141414" stroke-width="1.1"/>
+  <!-- Relaxed Straight-Fit Light-Wash Denim -->
+  <path d="M248 416 L352 416 L366 676 L312 676 L300 508 L288 676 L234 676 Z" fill="#7A93AC" stroke="#141414" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="300" y1="416" x2="300" y2="508" stroke="#141414" stroke-width="1.1"/>
+  <!-- Clean ivory sneakers -->
+  <path d="M234 676 L288 676 L292 696 L226 696 Z" fill="#FAF9F6" stroke="#141414" stroke-width="1.4"/>
+  <path d="M312 676 L366 676 L374 696 L308 696 Z" fill="#FAF9F6" stroke="#141414" stroke-width="1.4"/>
+  <!-- Terracotta Accent -->
+  <rect x="46" y="48" width="28" height="2" fill="#B85D3B"/>
+</svg>

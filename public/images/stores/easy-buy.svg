@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="eb-bg" x1="0" y1="0" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F3EC"/>
+      <stop offset="100%" stop-color="#E7E2D7"/>
+    </linearGradient>
+    <pattern id="terracotta-stripes" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#FAF9F6"/>
+      <rect width="3" height="14" fill="#B85D3B" fill-opacity="0.78"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="800" fill="url(#eb-bg)"/>
+  <!-- Warm limewash wall panel -->
+  <rect x="96" y="88" width="408" height="590" fill="#EFECE4" stroke="#DDD7CB" stroke-width="1.2"/>
+  <rect x="0" y="678" width="600" height="122" fill="#DFD9CC"/>
+  <!-- Editorial Silhouette: Terracotta-Striped Cotton Shirt + Cream Chinos -->
+  <ellipse cx="300" cy="186" rx="21" ry="27" fill="#6F4F3D"/>
+  <rect x="292" y="210" width="16" height="22" fill="#6F4F3D"/>
+  <path d="M279 182 C279 152, 322 152, 321 182 C312 167, 288 167, 279 182 Z" fill="#181716"/>
+  <!-- Striped Cotton Button-Down -->
+  <path d="M240 244 L286 228 L314 228 L360 244 L382 356 L352 362 L344 294 L348 430 L252 430 L256 294 L248 362 L218 356 Z" fill="url(#terracotta-stripes)" stroke="#141414" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="300" y1="232" x2="300" y2="430" stroke="#141414" stroke-width="1.1"/>
+  <!-- Relaxed Cream Chinos -->
+  <path d="M252 430 L348 430 L358 676 L310 676 L300 512 L290 676 L242 676 Z" fill="#E6DFD1" stroke="#141414" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Minimal tan slip-ons -->
+  <path d="M242 676 L290 676 L292 694 L236 694 Z" fill="#9E7348" stroke="#141414" stroke-width="1.2"/>
+  <path d="M310 676 L358 676 L364 694 L308 694 Z" fill="#9E7348" stroke="#141414" stroke-width="1.2"/>
+  <!-- Terracotta Accent -->
+  <rect x="46" y="48" width="28" height="2" fill="#B85D3B"/>
+</svg>

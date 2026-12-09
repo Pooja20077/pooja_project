@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="unlim-bg" x1="0" y1="0" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2EFE8"/>
+      <stop offset="100%" stop-color="#E4DFD4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#unlim-bg)"/>
+  <!-- Courtyard Arch -->
+  <path d="M120 690 L120 310 C120 185, 480 185, 480 310 L480 690 Z" fill="#FAF9F6" stroke="#D7D1C5" stroke-width="1.5"/>
+  <path d="M150 690 L150 325 C150 220, 450 220, 450 325 L450 690 Z" fill="#EAE5DA"/>
+  <!-- Floor shadow -->
+  <rect x="0" y="690" width="600" height="110" fill="#DCD6C9"/>
+  <!-- Editorial Silhouette: Indigo Linen Kurta & Ivory Trousers -->
+  <ellipse cx="300" cy="212" rx="21" ry="27" fill="#6A4D3B"/>
+  <rect x="292" y="236" width="16" height="22" fill="#6A4D3B"/>
+  <path d="M279 208 C279 180, 322 180, 321 208 C312 194, 288 194, 279 208 Z" fill="#181716"/>
+  <!-- Indigo Kurta -->
+  <path d="M242 268 L286 254 L314 254 L358 268 L382 396 L354 402 L344 316 L348 525 L252 525 L256 316 L246 402 L218 396 Z" fill="#2F4259" stroke="#141414" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Kurta placket & subtle motif dots -->
+  <line x1="300" y1="254" x2="300" y2="338" stroke="#FAF9F6" stroke-width="1.4" stroke-opacity="0.7"/>
+  <circle cx="275" cy="360" r="2.2" fill="#E8DFD0" fill-opacity="0.55"/>
+  <circle cx="325" cy="390" r="2.2" fill="#E8DFD0" fill-opacity="0.55"/>
+  <circle cx="282" cy="435" r="2.2" fill="#E8DFD0" fill-opacity="0.55"/>
+  <circle cx="318" cy="475" r="2.2" fill="#E8DFD0" fill-opacity="0.55"/>
+  <!-- Ivory Tailored Trousers -->
+  <path d="M256 525 L344 525 L350 688 L308 688 L300 562 L292 688 L250 688 Z" fill="#FAF9F6" stroke="#141414" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- Leather sandals -->
+  <rect x="248" y="688" width="44" height="10" rx="3" fill="#8B5A3C"/>
+  <rect x="308" y="688" width="44" height="10" rx="3" fill="#8B5A3C"/>
+  <!-- Gold accent rule -->
+  <rect x="46" y="48" width="28" height="2" fill="#A88440"/>
+</svg>
